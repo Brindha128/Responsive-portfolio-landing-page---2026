@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Brindha S - Full Stack Developer Portfolio">
+
+  <title>Brindha S | Full Stack Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 border-b border-slate-800 bg-[#080d1b]/95 backdrop-blur-lg">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+
+      <a href="#home" class="text-2xl font-extrabold tracking-tight">
+        Brindha<span class="text-purple-400">.</span>
+      </a>
+
+      <div class="hidden items-center gap-8 md:flex">
+        <a href="#home" class="nav-link text-sm text-slate-300">Home</a>
+        <a href="#about" class="nav-link text-sm text-slate-300">About</a>
+        <a href="#skills" class="nav-link text-sm text-slate-300">Skills</a>
+        <a href="#projects" class="nav-link text-sm text-slate-300">Projects</a>
+        <a href="#contact" class="rounded-full gradient-bg px-5 py-2.5 text-sm font-semibold text-white">Contact Me</a>
+      </div>
+
+      <button id="menu-btn" class="text-2xl text-white md:hidden" aria-label="Open navigation" aria-expanded="false">
+        ☰
+      </button>
+
+    </nav>
+
+    <div id="mobile-menu" class="hidden flex-col gap-5 border-t border-slate-800 bg-[#080d1b] px-6 py-6 md:hidden">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="mx-auto grid max-w-7xl items-center gap-14 px-6 py-24 md:grid-cols-2 md:py-36">
+
+      <div>
+        <p class="mb-5 font-semibold tracking-widest text-purple-400">
+          HELLO, WELCOME TO MY PORTFOLIO
+        </p>
+
+        <h1 class="text-5xl font-extrabold leading-tight md:text-7xl">
+          Hi, I'm <span class="gradient-text">Brindha S</span>
+        </h1>
+
+        <h2 class="mt-5 text-2xl font-bold text-slate-200 md:text-3xl">
+          Full Stack Developer
+        </h2>
+
+        <p class="mt-6 max-w-xl leading-8 text-slate-400">
+          I am a passionate beginner Full Stack Developer.
+          I enjoy creating beautiful, responsive and user-friendly
+          websites. I am continuously learning new technologies
+          and improving my development skills.
+        </p>
+
+        <div class="mt-9 flex flex-wrap gap-4">
+          <a href="#projects" class="gradient-bg rounded-full px-7 py-3.5 font-semibold text-white transition hover:opacity-90">
+            View My Work →
+          </a>
+
+          <a href="#contact" class="rounded-full border border-slate-600 px-7 py-3.5 font-semibold transition hover:border-purple-400 hover:text-purple-300">
+            Contact Me
+          </a>
+        </div>
+
+        <div class="mt-10 flex gap-6 text-sm text-slate-400">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub ↗</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="nav-link">LinkedIn ↗</a>
+        </div>
+      </div>
+
+      <div class="flex justify-center">
+        <div class="hero-glow flex h-72 w-72 items-center justify-center rounded-full border border-purple-400/30 bg-gradient-to-br from-purple-600/30 via-blue-600/20 to-slate-900 md:h-96 md:w-96">
+          <div class="flex h-56 w-56 items-center justify-center rounded-full border border-purple-400/30 bg-[#111a30] text-7xl font-extrabold text-purple-300 md:h-72 md:w-72 md:text-8xl">
+            BS
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="border-y border-slate-800 bg-slate-900/30 px-6 py-24">
+
+      <div class="mx-auto max-w-5xl">
+
+        <p class="text-center font-semibold tracking-widest text-purple-400">GET TO KNOW ME</p>
+
+        <h2 class="mt-3 text-center text-4xl font-bold md:text-5xl">
+          About <span class="gradient-text">Me</span>
+        </h2>
+
+        <div class="section-card mt-12 rounded-3xl p-8 md:p-12">
+
+          <h3 class="text-2xl font-bold">My Journey</h3>
+
+          <p class="mt-5 leading-8 text-slate-400">
+            I am Brindha S, an aspiring Full Stack Developer
+            interested in building modern web applications.
+            My learning journey includes HTML, CSS, JavaScript,
+            Tailwind CSS and other web development technologies.
+          </p>
+
+          <p class="mt-5 leading-8 text-slate-400">
+            I have also completed an AI Prompt Engineering course.
+            I am interested in combining web development knowledge
+            with AI tools to create useful digital experiences.
+          </p>
+
+          <div class="mt-8 grid gap-5 sm:grid-cols-2">
+
+            <div class="rounded-xl bg-slate-800/70 p-5">
+              <p class="text-sm text-slate-400">Current Role</p>
+              <p class="mt-2 font-semibold">Aspiring Full Stack Developer</p>
+            </div>
+
+            <div class="rounded-xl bg-slate-800/70 p-5">
+              <p class="text-sm text-slate-400">Interest</p>
+              <p class="mt-2 font-semibold">Web Development & AI</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="mx-auto max-w-7xl px-6 py-24">
+
+      <div class="text-center">
+        <p class="font-semibold tracking-widest text-purple-400">MY EXPERTISE</p>
+        <h2 class="mt-3 text-4xl font-bold md:text-5xl">
+          Skills & <span class="gradient-text">Technologies</span>
+        </h2>
+        <p class="mx-auto mt-5 max-w-2xl text-slate-400">
+          Technologies I am learning and using to build modern websites.
+        </p>
+      </div>
+
+      <div class="mt-14 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+
+        <div class="section-card rounded-2xl p-7 text-center">
+          <div class="text-4xl">🌐</div>
+          <h3 class="mt-4 font-bold">HTML5</h3>
+          <span class="mt-3 inline-block rounded-full bg-orange-500/10 px-3 py-1 text-xs text-orange-300">Frontend</span>
+        </div>
+
+        <div class="section-card rounded-2xl p-7 text-center">
+          <div class="text-4xl">🎨</div>
+          <h3 class="mt-4 font-bold">CSS3</h3>
+          <span class="mt-3 inline-block rounded-full bg-blue-500/10 px-3 py-1 text-xs text-blue-300">Frontend</span>
+        </div>
+
+        <div class="section-card rounded-2xl p-7 text-center">
+          <div class="text-4xl">⚡</div>
+          <h3 class="mt-4 font-bold">JavaScript</h3>
+          <span class="mt-3 inline-block rounded-full bg-yellow-500/10 px-3 py-1 text-xs text-yellow-300">Programming</span>
+        </div>
+
+        <div class="section-card rounded-2xl p-7 text-center">
+          <div class="text-4xl">💨</div>
+          <h3 class="mt-4 font-bold">Tailwind CSS</h3>
+          <span class="mt-3 inline-block rounded-full bg-cyan-500/10 px-3 py-1 text-xs text-cyan-300">Styling</span>
+        </div>
+
+        <div class="section-card rounded-2xl p-7 text-center">
+          <div class="text-4xl">⚛️</div>
+          <h3 class="mt-4 font-bold">React</h3>
+          <span class="mt-3 inline-block rounded-full bg-sky-500/10 px-3 py-1 text-xs text-sky-300">Frontend</span>
+        </div>
+
+        <div class="section-card rounded-2xl p-7 text-center">
+          <div class="text-4xl">🟢</div>
+          <h3 class="mt-4 font-bold">Node.js</h3>
+          <span class="mt-3 inline-block rounded-full bg-green-500/10 px-3 py-1 text-xs text-green-300">Backend</span>
+        </div>
+
+        <div class="section-card rounded-2xl p-7 text-center">
+          <div class="text-4xl">🍃</div>
+          <h3 class="mt-4 font-bold">MongoDB</h3>
+          <span class="mt-3 inline-block rounded-full bg-emerald-500/10 px-3 py-1 text-xs text-emerald-300">Database</span>
+        </div>
+
+        <div class="section-card rounded-2xl p-7 text-center">
+          <div class="text-4xl">🤖</div>
+          <h3 class="mt-4 font-bold">AI Prompt Engineering</h3>
+          <span class="mt-3 inline-block rounded-full bg-purple-500/10 px-3 py-1 text-xs text-purple-300">AI</span>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="border-y border-slate-800 bg-slate-900/30 px-6 py-24">
+
+      <div class="mx-auto max-w-7xl">
+
+        <div class="text-center">
+          <p class="font-semibold tracking-widest text-purple-400">MY RECENT WORK</p>
+          <h2 class="mt-3 text-4xl font-bold md:text-5xl">
+            Featured <span class="gradient-text">Projects</span>
+          </h2>
+        </div>
+
+        <div class="mt-14 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+
+          <article class="project-card section-card overflow-hidden rounded-2xl">
+
+            <div class="flex h-44 items-center justify-center bg-gradient-to-br from-purple-600/40 to-blue-600/30 text-6xl">
+              📰
+            </div>
+
+            <div class="p-7">
+              <span class="text-xs font-semibold text-purple-400">PROJECT 01</span>
+              <h3 class="mt-3 text-xl font-bold">The Daily Brief</h3>
+              <p class="mt-3 text-sm leading-7 text-slate-400">
+                A digital newspaper website built using HTML and CSS
+                with multiple pages and a subscription form.
+              </p>
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span class="rounded-full bg-slate-700 px-3 py-1 text-xs">HTML</span>
+                <span class="rounded-full bg-slate-700 px-3 py-1 text-xs">CSS</span>
+              </div>
+            </div>
+
+          </article>
+
+
+          <article class="project-card section-card overflow-hidden rounded-2xl">
+
+            <div class="flex h-44 items-center justify-center bg-gradient-to-br from-blue-600/40 to-cyan-600/30 text-6xl">
+              💻
+            </div>
+
+            <div class="p-7">
+              <span class="text-xs font-semibold text-purple-400">PROJECT 02</span>
+              <h3 class="mt-3 text-xl font-bold">Coding Workshop</h3>
+              <p class="mt-3 text-sm leading-7 text-slate-400">
+                A responsive event landing page with features,
+                speaker information and registration form.
+              </p>
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span class="rounded-full bg-slate-700 px-3 py-1 text-xs">HTML</span>
+                <span class="rounded-full bg-slate-700 px-3 py-1 text-xs">CSS Grid</span>
+              </div>
+            </div>
+
+          </article>
+
+
+          <article class="project-card section-card overflow-hidden rounded-2xl">
+
+            <div class="flex h-44 items-center justify-center bg-gradient-to-br from-pink-600/30 to-purple-600/40 text-6xl">
+              ✨
+            </div>
+
+            <div class="p-7">
+              <span class="text-xs font-semibold text-purple-400">PROJECT 03</span>
+              <h3 class="mt-3 text-xl font-bold">Personal Portfolio</h3>
+              <p class="mt-3 text-sm leading-7 text-slate-400">
+                A personal portfolio showcasing my skills,
+                projects and web development journey.
+              </p>
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span class="rounded-full bg-slate-700 px-3 py-1 text-xs">HTML</span>
+                <span class="rounded-full bg-slate-700 px-3 py-1 text-xs">Tailwind CSS</span>
+              </div>
+            </div>
+
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="mx-auto max-w-4xl px-6 py-24">
+
+      <div class="text-center">
+        <p class="font-semibold tracking-widest text-purple-400">LET'S CONNECT</p>
+        <h2 class="mt-3 text-4xl font-bold md:text-5xl">
+          Contact <span class="gradient-text">Me</span>
+        </h2>
+        <p class="mt-5 text-slate-400">
+          Have a project or opportunity? Feel free to contact me.
+        </p>
+      </div>
+
+      <form id="contact-form" class="section-card mt-12 space-y-6 rounded-3xl p-7 md:p-10">
+
+        <div>
+          <label for="name" class="mb-2 block text-sm font-semibold">Your Name</label>
+          <input id="name" name="name" type="text" required placeholder="Enter your name"
+            class="w-full rounded-xl border border-slate-700 bg-slate-900 px-4 py-3 text-white placeholder:text-slate-500">
+        </div>
+
+        <div>
+          <label for="email" class="mb-2 block text-sm font-semibold">Email Address</label>
+          <input id="email" name="email" type="email" required placeholder="Enter your email"
+            class="w-full rounded-xl border border-slate-700 bg-slate-900 px-4 py-3 text-white placeholder:text-slate-500">
+        </div>
+
+        <div>
+          <label for="message" class="mb-2 block text-sm font-semibold">Your Message</label>
+          <textarea id="message" name="message" rows="5" required placeholder="Write your message..."
+            class="w-full rounded-xl border border-slate-700 bg-slate-900 px-4 py-3 text-white placeholder:text-slate-500"></textarea>
+        </div>
+
+        <button type="submit" class="gradient-bg w-full rounded-xl px-6 py-4 font-bold text-white transition hover:opacity-90">
+          Send Message →
+        </button>
+
+        <p id="form-status" class="text-center text-sm text-purple-300" role="status" aria-live="polite"></p>
+
+      </form>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="border-t border-slate-800 bg-slate-900/40 px-6 py-9">
+
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 text-center md:flex-row">
+
+      <p class="text-slate-400">
+        © <span id="year"></span> Brindha S. All rights reserved.
+      </p>
+
+      <div class="flex gap-6 text-sm text-slate-400">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="nav-link">LinkedIn</a>
+        <a href="#home" class="nav-link">Back to Top ↑</a>
+      </div>
+
+    </div>
+
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+
+</body>
+</html>
